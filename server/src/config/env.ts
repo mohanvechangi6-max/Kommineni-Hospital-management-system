@@ -3,6 +3,13 @@ import { z } from 'zod';
 
 dotenv.config();
 
+// Render sets RENDER=true. The public site must never run in development mode there: the
+// development server refuses requests for the onrender.com address.
+if (process.env.RENDER === 'true') {
+  process.env.NODE_ENV = 'production';
+  process.env.APP_URL ||= process.env.RENDER_EXTERNAL_URL;
+}
+
 const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
   PORT: z.coerce.number().int().min(1).max(65535).default(3000),
