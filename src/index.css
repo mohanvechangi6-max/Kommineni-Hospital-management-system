@@ -114,3 +114,12 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* iPhones zoom the page when a focused field has text smaller than 16px. */
+@media (max-width: 767px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
