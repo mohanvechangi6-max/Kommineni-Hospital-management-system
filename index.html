@@ -2,6 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- This Render static site has no server, so sign-in and booking cannot work on it. Send visitors to the full app. -->
+    <script>
+      if (location.hostname === 'kommineni-hospital-management-system-nu5f.onrender.com') {
+        location.replace('https://kommineni-hospital-management-system.onrender.com' + location.pathname + location.search + location.hash);
+      }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kommineni Super Speciality Hospital — Official Website</title>
     <meta
