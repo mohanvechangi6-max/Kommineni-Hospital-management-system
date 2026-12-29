@@ -1,0 +1,6 @@
+{
+  "name": "Kommineni Super Speciality Hospital",
+  "description": "Official website and hospital management platform for Kommineni Super Speciality Hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

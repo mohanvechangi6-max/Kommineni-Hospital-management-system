@@ -1,0 +1,1052 @@
+{
+  "brand": {
+    "name": "Kommineni Super Speciality Hospital",
+    "shortName": "Kommineni Hospital",
+    "skipToContent": "Skip to main content"
+  },
+  "nav": {
+    "home": "Home",
+    "departments": "Departments",
+    "doctors": "Find a Doctor",
+    "services": "Services",
+    "facilities": "Facilities",
+    "packages": "Health Packages",
+    "articles": "Articles",
+    "contact": "Contact Us",
+    "bookAppointment": "Book Appointment",
+    "signIn": "Login",
+    "emergency": "Emergency 112",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "mainNavigation": "Primary navigation",
+    "register": "Register",
+    "signOut": "Sign out",
+    "account": "My account",
+    "about": "About Us",
+    "labReports": "Lab Reports",
+    "gallery": "Gallery",
+    "patientInfo": "Patient information"
+  },
+  "demo": {
+    "label": "Demo content"
+  },
+  "hero": {
+    "subheadline": "Explore our departments, find the right doctor and book your visit online. Our hospital desk is ready to guide you and your family.",
+    "quotes": [
+      "Good care begins with listening.",
+      "Your health comes first, every single day.",
+      "Small steps today, a healthier tomorrow.",
+      "Ask every question. Every answer matters.",
+      "Healing feels lighter with family beside you."
+    ],
+    "primaryCta": "Book Appointment",
+    "imageAlt": "Illustrative view of the hospital building with its name board under a blue sky"
+  },
+  "about": {
+    "sectionLabel": "About the Hospital",
+    "heading": "Built for clarity, documented care, and patient trust",
+    "missionTitle": "Mission",
+    "visionTitle": "Vision",
+    "approachTitle": "Care Approach",
+    "verificationNote": "Clinical facts, staff credentials, and contact details are published only after verification by hospital administration.",
+    "infrastructureTitle": "Hospital infrastructure",
+    "infrastructurePending": "Details of the building, beds and equipment will be published after the hospital verifies them."
+  },
+  "departments": {
+    "sectionLabel": "Medical departments",
+    "heading": "Specialities under one roof",
+    "subtitle": "Find the right speciality, read what it treats and book an appointment.",
+    "searchPlaceholder": "Search a department or illness",
+    "focusHeading": "Common problems treated",
+    "enquireAction": "Enquire about this department",
+    "emptyTitle": "No published departments yet",
+    "emptyBody": "Hospital departments are currently being verified by administration and will appear here once published.",
+    "noMatch": "No departments match your filter.",
+    "filterLabel": "Filter by group",
+    "showing_one": "Showing {{shown}} of {{count}} department",
+    "showing_other": "Showing {{shown}} of {{count}} departments",
+    "viewDetails": "View Details",
+    "illustrative": "Illustrative photo",
+    "photoUnavailable": "Photo not available",
+    "photoNote": "Photos marked \"Illustrative photo\" are licensed stock photographs. They do not show this hospital, its staff or its patients. Credits are on each department's page.",
+    "photoBy": "Photo:",
+    "photoCropped": "Cropped.",
+    "allDepartments": "All departments",
+    "doctorsHeading": "Doctors in this department",
+    "noDoctors": "No doctors are listed for this department yet. Please contact the hospital desk.",
+    "notFoundTitle": "Department not found",
+    "notFoundBody": "This department is not on the website now.",
+    "categories": {
+      "all": "All",
+      "medical": "Medical",
+      "surgical": "Surgical",
+      "women_children": "Women and children",
+      "critical": "Emergency and critical care",
+      "diagnostics": "Diagnostics and therapy"
+    },
+    "viewAll": "View All Departments"
+  },
+  "doctors": {
+    "sectionLabel": "Our doctors",
+    "heading": "Meet our doctors",
+    "subtitle": "Profiles are published after the hospital approves them.",
+    "allDepartments": "All departments",
+    "qualificationsLabel": "Qualifications",
+    "languagesLabel": "Languages",
+    "scheduleLabel": "OPD timings",
+    "feeLabel": "Consultation fee",
+    "feeUnpublished": "Fee details coming soon",
+    "bookCta": "Book appointment",
+    "emptyTitle": "No published doctor profiles yet",
+    "emptyBody": "Verified clinician profiles will be published here once approved by hospital administration.",
+    "noMatch": "No doctors match your search.",
+    "searchPlaceholder": "Search by name or speciality",
+    "experienceLabel": "Experience",
+    "experience_one": "{{count}} year",
+    "experience_other": "{{count}} years",
+    "viewProfile": "View Profile",
+    "viewAll": "View All Doctors",
+    "back": "All doctors",
+    "about": "About the doctor",
+    "notFoundTitle": "Doctor not found",
+    "notFoundBody": "This profile is not on the website now.",
+    "photoAlt": "Portrait of {{name}}",
+    "video": "Video consultation",
+    "videoOnly": "Offers video consultation"
+  },
+  "facilities": {
+    "sectionLabel": "Advanced facilities",
+    "heading": "Facilities that support your care",
+    "subtitle": "From diagnosis to recovery, see what is available at the hospital.",
+    "highlightsLabel": "Key workflow highlights",
+    "emptyTitle": "Facility details coming soon",
+    "emptyBody": "Verified infrastructure profiles and official hospital photographs will appear here once published.",
+    "viewAll": "View All Facilities",
+    "planned": {
+      "icu": "ICU",
+      "theatre": "Operation Theatre",
+      "lab": "Diagnostic Laboratory",
+      "radiology": "Radiology",
+      "rooms": "Patient Rooms",
+      "pharmacy": "Pharmacy",
+      "ambulance": "Ambulance",
+      "physio": "Physiotherapy"
+    }
+  },
+  "testimonials": {
+    "sectionLabel": "Patient stories",
+    "heading": "What our patients say",
+    "subtitle": "Published only after review and with the patient’s consent. After a completed visit, you can send yours from My account.",
+    "consentNote": "Published with patient consent",
+    "emptyTitle": "No published patient feedback yet",
+    "emptyBody": "Verified, patient-consented feedback will appear here once moderated and approved."
+  },
+  "packages": {
+    "sectionLabel": "Health checkup packages",
+    "heading": "Preventive checkups for every stage of life",
+    "subtitle": "Clear inclusions, fasting guidance and pricing.",
+    "fastingYes": "Fasting required",
+    "fastingNo": "No fasting required",
+    "durationLabel": "Estimated duration",
+    "includedLabel": "Included evaluations",
+    "pricePending": "Tariff coming soon",
+    "enquireCta": "Enquire about this package",
+    "emptyTitle": "Health packages coming soon",
+    "emptyBody": "Preventive screening packages and verified tariffs will be published here once approved.",
+    "viewDetails": "View Package Details",
+    "planned": {
+      "general": "General Health Checkup",
+      "full": "Full Body Checkup",
+      "cardiac": "Cardiac Checkup",
+      "diabetes": "Diabetes Screening",
+      "women": "Women’s Health",
+      "senior": "Senior Citizen Checkup"
+    },
+    "testsCount_one": "{{count}} test included",
+    "testsCount_other": "{{count}} tests included",
+    "plannedBody": "Tests and price will be published after hospital approval."
+  },
+  "articles": {
+    "sectionLabel": "Health Awareness Center",
+    "heading": "Practical health advice",
+    "subtitle": "Articles checked by a doctor before they are published.",
+    "readMinutes": "{{minutes}} min read",
+    "emptyTitle": "Health articles coming soon",
+    "emptyBody": "Clinically reviewed patient guidance articles will appear here once published.",
+    "read": "Read Article",
+    "viewAll": "View All Articles",
+    "reviewedBy": "Reviewed by {{name}}",
+    "back": "All articles",
+    "notFoundTitle": "Article not found",
+    "notFoundBody": "This article is not on the website now.",
+    "disclaimer": "This article is general information. It does not replace advice from your doctor.",
+    "searchPlaceholder": "Search articles",
+    "allTopics": "All topics",
+    "noMatch": "No articles match your search.",
+    "hasVideo": "Includes a video",
+    "watch": "Watch the video"
+  },
+  "contact": {
+    "sectionLabel": "Contact & Location",
+    "heading": "Reach Kommineni Super Speciality Hospital",
+    "subtitle": "Send a non-emergency enquiry directly to our hospital desk. All submissions are validated and stored securely.",
+    "detailsHeading": "Hospital details",
+    "addressLabel": "Address",
+    "receptionPhoneLabel": "Reception telephone",
+    "emergencyPhoneLabel": "Emergency desk",
+    "emailLabel": "Email",
+    "opdHoursLabel": "Working hours",
+    "mapLabel": "Location map",
+    "detailsComingSoon": "Details coming soon",
+    "formHeading": "Send an enquiry",
+    "fullNameLabel": "Full name",
+    "fullNamePlaceholder": "Enter your full name",
+    "phoneLabel": "Phone number",
+    "phonePlaceholder": "10-digit mobile or landline number",
+    "emailInputLabel": "Email address (optional)",
+    "emailPlaceholder": "name@example.com",
+    "subjectLabel": "Subject",
+    "subjectPlaceholder": "e.g., Department enquiry, health package question",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Describe how our hospital desk can assist you (do not share urgent clinical emergencies here).",
+    "consentLabel": "I consent to Kommineni Super Speciality Hospital storing and reviewing these contact details solely to respond to my enquiry.",
+    "submitButton": "Send enquiry",
+    "submittingButton": "Sending enquiry...",
+    "successTitle": "Enquiry recorded",
+    "successBody": "Your enquiry has been saved with reference ID {{referenceId}}.",
+    "emailNotConfiguredNote": "Note: Automated email confirmation is not configured in this environment yet; your enquiry is recorded in the hospital database.",
+    "sendAnother": "Send another enquiry",
+    "validation": {
+      "fullNameRequired": "Please enter your full name (at least 2 characters).",
+      "phoneInvalid": "Please enter a valid phone number (7 to 20 digits).",
+      "emailInvalid": "Please enter a valid email address.",
+      "subjectRequired": "Please enter a short subject.",
+      "messageMin": "Please enter a message of at least 10 characters.",
+      "consentRequired": "Please confirm consent before submitting your enquiry."
+    },
+    "errors": {
+      "rateLimited": "Too many enquiries were sent recently. Please wait a few minutes and try again.",
+      "generic": "We could not submit your enquiry right now. Please try again."
+    },
+    "whatsappLabel": "WhatsApp",
+    "whatsappAction": "Chat on WhatsApp",
+    "directions": "Get Directions",
+    "mapTitle": "Map showing the hospital"
+  },
+  "footer": {
+    "description": "Official website of Kommineni Super Speciality Hospital.",
+    "quickLinksTitle": "Quick links",
+    "patientAccessTitle": "Patient services",
+    "emergencyReminder": "National Emergency (India): 112. Online forms never replace emergency calls.",
+    "copyright": "© {{year}} Kommineni Super Speciality Hospital. All rights reserved.",
+    "departmentsTitle": "Departments",
+    "contactTitle": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms and Conditions",
+    "legalPending": "Legal pages are awaiting review by the hospital’s legal adviser."
+  },
+  "states": {
+    "loading": "Loading hospital information...",
+    "errorTitle": "Unable to load hospital content",
+    "errorBody": "The server did not respond as expected. Please retry in a moment.",
+    "retry": "Retry"
+  },
+  "futurePages": {
+    "emergencyCallNote": "In a medical emergency, do not book online. Call 112 now.",
+    "backHome": "Back to homepage",
+    "goToContact": "Go to contact form",
+    "legal": {
+      "kicker": "Legal & Data Protection Notice",
+      "title": "Privacy Policy & Terms Pending Legal Verification",
+      "body": "This platform is architected with data minimization, explicit consent capture, and auditability aligned with India's Digital Personal Data Protection Act, 2023. Official Privacy Policy and Terms of Use will be published here once confirmed by the hospital's legal adviser.",
+      "whatToDo": "For questions about how enquiry records are handled, contact the hospital desk."
+    }
+  },
+  "auth": {
+    "identifierLabel": "Mobile number or email",
+    "phoneLabel": "Mobile number",
+    "phoneHint": "10-digit Indian mobile number, or a number with country code (+).",
+    "emailLabel": "Email (optional)",
+    "passwordLabel": "Password",
+    "passwordHint": "At least 8 characters.",
+    "confirmPasswordLabel": "Confirm password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "consentLabel": "I agree that the hospital may store these details to create and manage my account.",
+    "signIn": {
+      "title": "Sign in to your account",
+      "subtitle": "Use the mobile number or email you registered with.",
+      "submitting": "Signing in...",
+      "noAccount": "New here?"
+    },
+    "register": {
+      "title": "Create your patient account",
+      "subtitle": "You will be signed in as soon as your account is created.",
+      "submit": "Create account",
+      "submitting": "Creating account...",
+      "haveAccount": "Already have an account?"
+    },
+    "account": {
+      "welcome": "Welcome, {{name}}",
+      "subtitle": "You are signed in. These are your account details.",
+      "email": "Email",
+      "memberSince": "Registered on",
+      "notProvided": "Not provided",
+      "openAdmin": "Open hospital admin",
+      "openDoctor": "Open my doctor screen"
+    },
+    "photo": {
+      "add": "Add photo",
+      "change": "Change photo",
+      "take": "Take photo",
+      "cameraTitle": "Take your profile photo",
+      "cameraView": "Camera view",
+      "starting": "Starting the camera. If your browser asks, choose Allow.",
+      "capture": "Take photo",
+      "shotAlt": "The photo you just took",
+      "retake": "Take again",
+      "use": "Use this photo",
+      "blocked": "The camera is blocked. Allow the camera for this website in your browser settings, or add a photo from your device.",
+      "unavailable": "No camera could be used here. Please add a photo from your device.",
+      "remove": "Remove",
+      "saving": "Saving…",
+      "alt": "Your profile photo",
+      "hint": "JPG, PNG or WebP, up to 10 MB. Only you can see it.",
+      "invalid": "Please choose a JPG, PNG or WebP photo, at least 200 × 200 pixels and up to 10 MB."
+    },
+    "validation": {
+      "identifierRequired": "Please enter your mobile number or email.",
+      "passwordRequired": "Please enter your password.",
+      "phoneInvalid": "Please enter a valid mobile number.",
+      "passwordMin": "Password must be at least 8 characters.",
+      "passwordMax": "Password must be 128 characters or fewer.",
+      "passwordMismatch": "The two passwords do not match.",
+      "consentRequired": "Please confirm consent to create your account."
+    },
+    "errors": {
+      "invalidCredentials": "The mobile number/email or password is incorrect.",
+      "accountDisabled": "This account is disabled. Please contact the hospital desk.",
+      "phoneTaken": "An account with this mobile number already exists. Please sign in.",
+      "emailTaken": "An account with this email already exists. Please sign in.",
+      "rateLimited": "Too many attempts. Please wait 15 minutes and try again.",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "call": {
+    "title": "Call this number from your phone",
+    "body": "If this computer cannot make calls, dial the number above on any mobile or landline now.",
+    "fromComputer": "Call from this device",
+    "copy": "Copy number",
+    "copied": "Copied",
+    "close": "Close"
+  },
+  "booking": {
+    "title": "Book an appointment",
+    "subtitle": "Choose a department, doctor and time. Free times are live from the doctor's schedule.",
+    "progress": "Booking steps",
+    "stepOf": "Step {{step}} of {{total}}",
+    "steps": {
+      "department": "Department",
+      "doctor": "Doctor",
+      "patient": "Patient details",
+      "schedule": "Date and time",
+      "consultation": "Consultation",
+      "payment": "Payment",
+      "confirmation": "Confirmation"
+    },
+    "back": "Back",
+    "continue": "Continue",
+    "summary": "Your appointment",
+    "departmentTitle": "Choose a department",
+    "departmentBody": "Not sure? Contact the hospital desk and they will guide you.",
+    "doctorCount_one": "{{count}} doctor available to book",
+    "doctorCount_other": "{{count}} doctors available to book",
+    "departmentClosed": "Online booking not open yet",
+    "doctorTitle": "Choose a doctor",
+    "doctorBody": "Doctors in this department.",
+    "chooseDoctor": "Choose this doctor",
+    "doctorClosed": "Not taking online bookings now.",
+    "feeAtDesk": "Ask at the hospital desk",
+    "notOpenTitle": "Online booking is not open yet",
+    "noDoctors": "No doctor timings have been published yet. Please contact the hospital desk.",
+    "setTimings": "Set doctor timings",
+    "signInTitle": "Sign in to continue",
+    "signInBody": "Please sign in or register, so that only you can view or change this appointment. You will return to this doctor.",
+    "patientTitle": "Who is the patient?",
+    "patientBody": "You can book for yourself or for a family member.",
+    "patientName": "Patient name",
+    "age": "Age",
+    "gender": "Gender",
+    "genders": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "patientType": "Patient type",
+    "patientTypes": {
+      "new": "New patient",
+      "newHint": "First visit to this hospital",
+      "existing": "Existing patient",
+      "existingHint": "Has visited before"
+    },
+    "scheduleTitle": "Choose a date and time",
+    "scheduleBody": "Times taken by others disappear while you choose.",
+    "calendarHint": "The small number shows how many times are free that day.",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "freeSlots_one": "{{count}} time free",
+    "freeSlots_other": "{{count}} times free",
+    "periods": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening"
+    },
+    "noSlots": "No times are free on this date. Please choose another date.",
+    "fullyBooked": "This doctor has no free times in the next 30 days. Please choose another doctor or contact the hospital desk.",
+    "chooseTime": "Choose a time",
+    "consultationTitle": "About the consultation",
+    "consultationType": "Consultation type",
+    "types": {
+      "in_person": "In person",
+      "in_personHint": "Visit the doctor at the hospital",
+      "phone": "Phone call",
+      "phoneHint": "The doctor calls the patient's mobile number",
+      "video": "Video call",
+      "videoHint": "Meet the doctor online from home"
+    },
+    "typeNotOffered": "This doctor does not offer this",
+    "reason": "Reason for visit",
+    "reasonHint": "A short description. Seen by the doctor and the hospital desk.",
+    "report": "Medical report (optional)",
+    "chooseReport": "Choose a file",
+    "removeReport": "Remove",
+    "reportHint": "PDF, JPG or PNG, up to 5 MB. Only you and your doctor can open it.",
+    "paymentTitle": "Fee and payment",
+    "paymentMethod": "Payment method",
+    "methods": {
+      "at_hospital": "Pay at the hospital",
+      "at_hospitalHint": "Pay at the desk when you arrive",
+      "online": "Pay online",
+      "onlineHint": "UPI, card or net banking through Razorpay",
+      "onlineClosed": "Not available yet at this hospital",
+      "onlineNoFee": "Not available for this doctor"
+    },
+    "paymentStatusLabel": "Payment status",
+    "paymentStatus": {
+      "not_required": "No fee",
+      "due_at_hospital": "To be paid at the hospital",
+      "pending": "Not paid yet",
+      "paid": "Paid",
+      "refund_due": "Refund due",
+      "refunded": "Refunded"
+    },
+    "approvalNote": "The hospital desk approves this doctor's bookings. You will see the answer in My appointments.",
+    "consent": "I agree that the hospital may use these details to arrange and provide this consultation.",
+    "submit": "Confirm appointment",
+    "submitOnline": "Continue to payment",
+    "submitting": "Booking...",
+    "successTitle": "Appointment confirmed",
+    "successBody": "Please download the slip and show it at the hospital desk. We do not send an SMS or email yet.",
+    "requestedTitle": "Request sent for approval",
+    "requestedBody": "The hospital desk will approve or decline it. This time is held for you until then. Check My appointments for the answer.",
+    "pendingTitle": "Payment is not complete",
+    "pendingBody": "Your time is held until {{time}}. The appointment is confirmed only after payment.",
+    "refundTitle": "Payment received too late",
+    "refundBody": "This time was given to someone else before your payment arrived. The hospital must refund you. Please contact the desk with this reference.",
+    "payNow": "Pay now",
+    "waitingPayment": "Waiting for payment...",
+    "downloadSlip": "Download slip (PDF)",
+    "doctor": "Doctor",
+    "when": "Date and time",
+    "reference": "Appointment ID",
+    "myAppointments": "My appointments",
+    "bookAnother": "Book another",
+    "none": "You have no appointments yet.",
+    "cancel": "Cancel appointment",
+    "confirmCancel": "Yes, cancel it",
+    "keep": "Keep it",
+    "reschedule": "Change date or time",
+    "confirmReschedule": "Move to this time",
+    "keepTime": "Keep the current time",
+    "hospitalNote": "Note from the hospital: {{note}}",
+    "status": {
+      "pending_payment": "Waiting for payment",
+      "requested": "Waiting for approval",
+      "confirmed": "Confirmed",
+      "checked_in": "Checked in",
+      "in_consultation": "In consultation",
+      "completed": "Completed",
+      "no_show": "Missed",
+      "rejected": "Declined",
+      "cancelled": "Cancelled",
+      "expired": "Payment time over"
+    },
+    "validation": {
+      "age": "Please enter an age from 0 to 120.",
+      "gender": "Please choose a gender.",
+      "type": "Please choose new or existing patient.",
+      "reason": "Please enter the reason for your visit.",
+      "consent": "Please confirm this to book."
+    },
+    "toasts": {
+      "booked": "Your booking is saved.",
+      "cancelled": "The appointment is cancelled.",
+      "rescheduled": "The appointment is moved.",
+      "paid": "Payment received.",
+      "reportSaved": "Your report is attached."
+    },
+    "errors": {
+      "slotTaken": "This time was just taken. Please choose another.",
+      "doctorUnavailable": "This doctor is not taking online bookings now.",
+      "typeUnavailable": "This doctor does not offer this consultation type.",
+      "limit": "You already have 5 upcoming appointments. Cancel one to book another.",
+      "checkDetails": "Please check the details and try again.",
+      "cannotCancel": "This appointment can no longer be cancelled online. Please contact the hospital desk.",
+      "cannotReschedule": "This appointment can no longer be changed online. Please contact the hospital desk.",
+      "paymentUnavailable": "Online payment is not working now. Choose to pay at the hospital, or try again later.",
+      "paymentClosed": "The time to pay has ended. Please book again.",
+      "paymentNotVerified": "We could not confirm your payment yet. If money was taken, do not pay again. Check My appointments or contact the desk.",
+      "file": "Please choose a PDF, JPG or PNG file up to 5 MB.",
+      "reportFailed": "The appointment is saved, but the report was not uploaded."
+    },
+    "noDoctorsHere": "No doctor in this department can be booked online yet. Choose another department or contact the hospital desk.",
+    "joinVideo": "Join video call",
+    "videoPending": "Your doctor will add the video link here before the visit.",
+    "followUp": "Your next visit is planned for {{date}}."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "unread": "{{count}} unread",
+    "empty": "No notifications yet.",
+    "dismiss": "Dismiss",
+    "types": {
+      "booked": "New appointment booked",
+      "requested": "Appointment waiting for approval",
+      "rescheduled": "Appointment moved to a new time",
+      "cancelled": "Appointment cancelled",
+      "status_changed": "Appointment updated",
+      "refund_due": "Refund needed for a late payment",
+      "document": "New document in your health locker",
+      "follow_up": "Reminder: follow-up visit",
+      "medicine": "Time for your medicine"
+    }
+  },
+  "common": {
+    "viewMore": "View More",
+    "toBeConfirmed": "To be confirmed",
+    "placeholderNote": "Items marked \"To be confirmed\" are placeholders. Details appear once the hospital verifies them.",
+    "viewDetails": "View Details"
+  },
+  "quick": {
+    "title": "Quick access",
+    "items": {
+      "book": {
+        "title": "Book Appointment",
+        "body": "Choose a doctor and time"
+      },
+      "doctor": {
+        "title": "Find a Doctor",
+        "body": "Search by name or speciality"
+      },
+      "departments": {
+        "title": "Departments",
+        "body": "See what each one treats"
+      },
+      "reports": {
+        "title": "Health Locker",
+        "body": "Reports and prescriptions"
+      },
+      "portal": {
+        "title": "Patient Portal",
+        "body": "Your visits and slips"
+      },
+      "contact": {
+        "title": "Contact Hospital",
+        "body": "Send us an enquiry"
+      }
+    }
+  },
+  "why": {
+    "sectionLabel": "Why choose us",
+    "heading": "Care built around you",
+    "subtitle": "What you can expect when you choose our hospital.",
+    "items": {
+      "patient": {
+        "title": "Patient-focused care",
+        "body": "Clear explanations, respect for your questions, and family involvement in decisions."
+      },
+      "doctors": {
+        "title": "Qualified medical professionals",
+        "body": "Each doctor’s qualifications are listed on their profile once the hospital has checked them."
+      },
+      "infrastructure": {
+        "title": "Modern infrastructure",
+        "body": "Facilities are listed here with real details as the hospital confirms each one."
+      },
+      "appointments": {
+        "title": "Convenient appointments",
+        "body": "Book, reschedule or cancel online, and get updates on your visit in your account."
+      }
+    },
+    "capabilitiesTitle": "Verified hospital capabilities",
+    "capabilitiesPending": "The hospital’s verified capabilities will be listed here after confirmation."
+  },
+  "patientInfo": {
+    "sectionLabel": "Patients and visitors",
+    "heading": "Plan your visit",
+    "subtitle": "What to know before, during and after your stay.",
+    "pending": "The hospital will publish these details soon. Until then, please ask the hospital desk.",
+    "ask": "Ask the hospital desk",
+    "items": {
+      "admissionInfo": "Admission process",
+      "dischargeInfo": "Discharge process",
+      "visitingHours": "Visiting hours",
+      "insuranceInfo": "Insurance and cashless services",
+      "billingInfo": "Billing information",
+      "patientGuidelines": "Patient guidelines"
+    },
+    "insurers": "Accepted insurance companies"
+  },
+  "queue": {
+    "sectionLabel": "Live OPD queue",
+    "heading": "Know your turn before you arrive",
+    "subtitle": "Token numbers update as the hospital desk checks patients in. No patient names are shown.",
+    "live": "Live",
+    "updated": "Updated {{time}}",
+    "currentToken": "Current token",
+    "waiting": "Waiting patients",
+    "estimate": "Estimated wait",
+    "minutes_one": "About {{count}} minute",
+    "minutes_other": "About {{count}} minutes",
+    "noWait": "No wait",
+    "none": "None",
+    "emptyTitle": "No OPD queue right now",
+    "emptyBody": "Doctors with consultations today will appear here.",
+    "error": "The live queue could not be loaded.",
+    "note": "The wait is an estimate from the number of patients ahead. Emergencies can change it.",
+    "yourToken": "Your token",
+    "status": {
+      "in_consultation": "In consultation",
+      "waiting": "Patients waiting",
+      "open": "Available",
+      "closed": "Finished for today",
+      "on_leave": "On leave today"
+    },
+    "yourTurn": "It is your turn now",
+    "next": "You are next",
+    "ahead_one": "{{count}} patient ahead of you",
+    "ahead_other": "{{count}} patients ahead of you",
+    "signIn": "Sign in to see your own token."
+  },
+  "gallery": {
+    "sectionLabel": "Virtual hospital tour",
+    "heading": "Walk through the hospital",
+    "subtitle": "Real photographs, added by the hospital.",
+    "pending": "Photo coming soon",
+    "tour": "Start 360° Tour",
+    "viewAll": "View Gallery",
+    "close": "Close photo",
+    "next": "Next photo",
+    "previous": "Previous photo",
+    "filterAll": "All",
+    "categories": {
+      "building": "Hospital building",
+      "reception": "Reception",
+      "rooms": "Patient rooms",
+      "diagnostics": "Diagnostic facilities",
+      "equipment": "Medical equipment",
+      "infrastructure": "Hospital infrastructure",
+      "waiting": "Waiting area",
+      "consultation": "Consultation rooms"
+    },
+    "walk": "Start Photo Tour"
+  },
+  "labReports": {
+    "attached": "Reports you attached to appointments",
+    "empty": "You have not attached any reports yet. You can add one while booking an appointment."
+  },
+  "tip": {
+    "label": "Health tip of the day"
+  },
+  "emergency": {
+    "title": "Emergency? Get help now",
+    "call": "Emergency call",
+    "callNumber": "Call {{number}}",
+    "hospitalPending": "The hospital’s own emergency number is coming soon.",
+    "ambulance": "Ambulance",
+    "ambulancePending": "The hospital’s ambulance number is coming soon. Call 112 for an ambulance now.",
+    "location": "Hospital location",
+    "locationPending": "The address is coming soon.",
+    "whatToDo": "What to do",
+    "steps": [
+      "Call 112 and say exactly where you are.",
+      "Stay on the line and follow what they tell you.",
+      "Send someone outside to guide the ambulance.",
+      "Keep the patient’s medicines and reports ready."
+    ]
+  },
+  "assistant": {
+    "sectionLabel": "Smart appointment assistant",
+    "heading": "Not sure which doctor to see?",
+    "subtitle": "Tell us the problem and we will show the right department and its doctors.",
+    "placeholder": "Type a problem, e.g. knee pain",
+    "noMatch": "We could not match that. Choose Not sure, or try another word.",
+    "chosen": "Your problem:",
+    "change": "Change",
+    "warningTitle": "Is any of this happening now?",
+    "warnings": [
+      "Severe chest pain or pressure",
+      "Difficulty breathing",
+      "Sudden weakness on one side, or trouble speaking",
+      "Fainting, fits or not waking up",
+      "Heavy bleeding or a serious injury",
+      "Thoughts of harming yourself"
+    ],
+    "yes": "Yes, right now",
+    "no": "No",
+    "urgentTitle": "This needs emergency care",
+    "urgentBody": "Do not wait for an appointment. Call 112 now or go to the nearest emergency department.",
+    "suggested": "Department to visit",
+    "noDepartment": "Our desk will guide you to the right doctor",
+    "disclaimer": "This only suggests a department. It is not a diagnosis. What you type stays on this device.",
+    "problems": {
+      "heart": "Heart or blood pressure",
+      "bones": "Bones, joints or back pain",
+      "fever": "Fever, cold or weakness",
+      "breathing": "Breathing or cough",
+      "stomach": "Stomach or digestion",
+      "nerves": "Headache or dizziness",
+      "skin": "Skin or hair",
+      "ent": "Ear, nose or throat",
+      "eyes": "Eyes",
+      "teeth": "Teeth or gums",
+      "women": "Pregnancy or women’s health",
+      "child": "Child health",
+      "kidney": "Kidney or urine",
+      "sugar": "Diabetes or thyroid",
+      "mind": "Stress, sleep or mood",
+      "unsure": "Not sure"
+    }
+  },
+  "journey": {
+    "title": "Visit progress",
+    "sectionLabel": "Patient journey",
+    "heading": "Follow your visit step by step",
+    "subtitle": "Each step updates when the hospital desk or your doctor records it.",
+    "yours": "Your visit:",
+    "signIn": "Sign in to see your visit",
+    "open": "Open my appointments",
+    "steps": {
+      "appointment": {
+        "title": "Appointment",
+        "body": "Book a doctor and time online."
+      },
+      "checkIn": {
+        "title": "Check-in",
+        "body": "Show your slip at the desk and get a token."
+      },
+      "consultation": {
+        "title": "Consultation",
+        "body": "Meet your doctor when your token is called."
+      },
+      "tests": {
+        "title": "Tests",
+        "body": "Complete any tests the doctor asks for."
+      },
+      "followUp": {
+        "title": "Follow-up",
+        "body": "See your next visit date and get a reminder."
+      }
+    },
+    "state": {
+      "done": "Done",
+      "current": "Now",
+      "upcoming": "Later",
+      "skipped": "Not needed"
+    }
+  },
+  "finder": {
+    "title": "Find a checkup for you",
+    "age": "Age group",
+    "concern": "Health concern",
+    "ages": {
+      "u18": "Under 18",
+      "a18": "18 to 35",
+      "a36": "36 to 50",
+      "a51": "51 to 65",
+      "a66": "Over 65"
+    },
+    "concerns": {
+      "general": "General health",
+      "heart": "Heart",
+      "diabetes": "Diabetes",
+      "women": "Women’s health",
+      "bones": "Bones",
+      "kidney": "Kidney",
+      "liver": "Liver",
+      "thyroid": "Thyroid",
+      "cancer": "Cancer screening"
+    },
+    "none": "No package matches this choice.",
+    "note": "Matches use the ages and concerns set for each package by the hospital. A doctor must confirm which tests you need."
+  },
+  "events": {
+    "sectionLabel": "Health camps and events",
+    "heading": "Upcoming camps and programmes",
+    "subtitle": "Free camps, awareness programmes and vaccination drives.",
+    "viewAll": "View All Events",
+    "emptyTitle": "No events planned right now",
+    "emptyBody": "New camps and programmes will appear here.",
+    "free": "Free",
+    "ask": "Ask about this event",
+    "types": {
+      "camp": "Health camp",
+      "awareness": "Awareness programme",
+      "vaccination": "Vaccination drive"
+    }
+  },
+  "services": {
+    "sectionLabel": "Online patient services",
+    "heading": "Care that continues at home",
+    "subtitle": "Use these with your patient account.",
+    "videoCount_one": "{{count}} doctor offers video now",
+    "videoCount_other": "{{count}} doctors offer video now",
+    "videoNone": "No doctor offers video yet",
+    "insurerCount_one": "{{count}} company accepted",
+    "insurerCount_other": "{{count}} companies accepted",
+    "insurerNone": "Accepted companies coming soon",
+    "items": {
+      "locker": {
+        "title": "Digital Health Locker",
+        "body": "Prescriptions, lab reports, discharge summaries and past visits, visible only to you and your doctor.",
+        "action": "Open my locker"
+      },
+      "video": {
+        "title": "Online Consultation",
+        "body": "Book a video call and join from your account using a private link from your doctor.",
+        "action": "See video doctors"
+      },
+      "reminders": {
+        "title": "Medicine Reminder",
+        "body": "Set medicine times and get an alert in this app. Follow-up visits are reminded too.",
+        "action": "Set a reminder"
+      },
+      "opinion": {
+        "title": "Second Opinion",
+        "body": "Ask another specialist to look at your diagnosis or treatment plan.",
+        "action": "Request an opinion"
+      },
+      "blood": {
+        "title": "Blood Donation Connect",
+        "body": "Register as a donor, or ask the hospital desk to help find blood.",
+        "action": "Donate or request"
+      },
+      "insurance": {
+        "title": "Insurance and Cashless",
+        "body": "See which insurance companies the hospital accepts and how cashless treatment works.",
+        "action": "View details"
+      }
+    }
+  },
+  "faq": {
+    "title": "Ask our hospital assistant",
+    "intro": "Choose a question or type your own. This assistant answers hospital questions only. It cannot give medical advice.",
+    "placeholder": "Type your question",
+    "send": "Send question",
+    "unknown": "Sorry, I do not have an answer for that. The hospital desk can help you.",
+    "unpublished": "The hospital has not published this yet.",
+    "hospitalLine": "Hospital emergency desk: {{number}}.",
+    "questions": {
+      "emergency": "Emergency",
+      "timings": "Hospital timings",
+      "book": "How to book",
+      "departments": "Departments",
+      "location": "Location",
+      "which": "Which doctor?",
+      "reports": "My reports",
+      "insurance": "Insurance",
+      "packages": "Health packages"
+    },
+    "answers": {
+      "emergency": "Call 112 now. Do not wait for a reply here.",
+      "timings": "Each doctor’s days and times are on their profile.",
+      "book": "Choose a department, a doctor and a free time, then confirm. You can change or cancel it from My account.",
+      "departments": "See every department and the problems it treats.",
+      "which": "I cannot give medical advice, but the appointment assistant can show you the right department.",
+      "reports": "Sign in and open your health locker for reports, prescriptions and discharge summaries.",
+      "packages": "Compare the tests and prices of each health package."
+    },
+    "links": {
+      "emergency": "Emergency contacts",
+      "timings": "See doctor timings",
+      "book": "Book an appointment",
+      "departments": "See departments",
+      "location": "Map and contact",
+      "which": "Open the appointment assistant",
+      "reports": "Open health locker",
+      "insurance": "Insurance details",
+      "packages": "See health packages"
+    }
+  },
+  "locker": {
+    "title": "Health Locker",
+    "subtitle": "Only you and your treating doctor can open these files.",
+    "fromHospital": "Documents from your doctor",
+    "kinds": {
+      "prescription": "Prescriptions",
+      "lab_report": "Lab reports",
+      "discharge_summary": "Discharge summaries"
+    },
+    "kindOne": {
+      "prescription": "Prescription",
+      "lab_report": "Lab report",
+      "discharge_summary": "Discharge summary"
+    },
+    "empty": "Nothing here yet. Documents appear when your doctor adds them.",
+    "download": "Download",
+    "pastVisits": "Previous appointments",
+    "noVisits": "No completed visits yet."
+  },
+  "reminders": {
+    "title": "Medicine Reminder",
+    "subtitle": "Add the medicines your doctor prescribed and when to take them.",
+    "notice": "Reminders appear in this website under the bell. Keep it open to see them on time. We do not send SMS or WhatsApp messages yet.",
+    "add": "Add a medicine",
+    "medicine": "Medicine name",
+    "note": "Note (optional)",
+    "notePlaceholder": "e.g. 1 tablet after food",
+    "start": "Start date",
+    "end": "End date",
+    "times": "Times each day",
+    "timeNumber": "Time {{number}}",
+    "removeTime": "Remove time {{number}}",
+    "addTime": "Add another time",
+    "save": "Save reminder",
+    "saved": "Reminder saved.",
+    "active": "My reminders",
+    "empty": "No reminders yet.",
+    "until": "until {{date}}",
+    "remove": "Remove"
+  },
+  "requests": {
+    "mine": "My requests",
+    "sent": "Request sent. Reference: {{referenceId}}",
+    "send": "Send request",
+    "consent": "I agree that the hospital desk may use these details and call me about this request.",
+    "units_one": "{{count}} unit",
+    "units_other": "{{count}} units",
+    "status": {
+      "received": "Received",
+      "in_review": "In progress",
+      "closed": "Closed"
+    }
+  },
+  "opinion": {
+    "title": "Second Opinion",
+    "subtitle": "The hospital desk will call you to arrange a specialist.",
+    "details": "Your diagnosis and question",
+    "detailsHint": "Tell us what you were told, any treatment so far, and what you want to know. The hospital desk reads this. Bring your reports to the visit."
+  },
+  "blood": {
+    "title": "Blood Donation",
+    "subtitle": "Register as a donor or ask for help finding blood.",
+    "urgent": "This page does not guarantee blood and is not for emergencies. If it is urgent, call the hospital or 112.",
+    "signIn": "Sign in to register as a donor or send a request. Your number is shown only to the hospital desk.",
+    "group": "Blood group",
+    "chooseGroup": "Choose a group",
+    "area": "Area or town",
+    "last": "Last donation (optional)",
+    "donorTitle": "Become a donor",
+    "donorYou": "You are a registered donor",
+    "donorConsent": "I agree that the hospital may call me when blood is needed. I can leave the list at any time.",
+    "register": "Register as donor",
+    "update": "Update my details",
+    "leave": "Leave the donor list",
+    "saved": "Donor details saved.",
+    "removed": "You are no longer on the donor list.",
+    "requestTitle": "Request blood",
+    "units": "Units needed",
+    "neededBy": "Needed by",
+    "details": "Patient, hospital and other details"
+  },
+  "feedback": {
+    "open": "Give feedback on this visit",
+    "name": "Name to show",
+    "quote": "Your experience",
+    "consent": "I agree that the hospital may publish this with the name above.",
+    "send": "Send feedback",
+    "sent": "Thank you. The hospital will review it before publishing.",
+    "done": "You have sent feedback for this visit."
+  },
+  "home": {
+    "scroll": "Scroll to explore",
+    "scrollRing": "Scroll to explore — Scroll to explore —",
+    "strip": "Super Speciality Hospital",
+    "marquee": [
+      "Book online",
+      "Find a doctor",
+      "Health Locker",
+      "Video consultation",
+      "Medicine reminders",
+      "Second opinion",
+      "Blood donation",
+      "Patient care"
+    ],
+    "manifesto": {
+      "label": "Our promise",
+      "text": "Good care starts with being heard. We help you reach the right doctor, explain each step in clear words, and keep your family informed from the first visit to the follow-up."
+    },
+    "leader": {
+      "name": "Dr. Kommineni Veera Sankara Rao",
+      "role": "Managing Director",
+      "speciality": "Physician, General Medicine",
+      "photoAlt": "Portrait of Dr. Kommineni Veera Sankara Rao",
+      "address": "Address",
+      "hours": "Hours",
+      "hoursValue": "Open 24 hours",
+      "phone": "Phone"
+    },
+    "journey": {
+      "title": "Your visit,",
+      "outline": "step by step"
+    },
+    "services": {
+      "title": "Care that continues",
+      "outline": "at home"
+    },
+    "departments": {
+      "title": "Find the right",
+      "outline": "department",
+      "viewAll": "View all {{count}} departments"
+    },
+    "facilities": {
+      "title": "Facilities that support",
+      "outline": "your care"
+    },
+    "why": {
+      "title": "Care built",
+      "outline": "around you"
+    },
+    "awareness": {
+      "title": "Practical health",
+      "outline": "advice"
+    },
+    "events": {
+      "title": "Upcoming camps and",
+      "outline": "programmes"
+    },
+    "stories": {
+      "title": "What our patients",
+      "outline": "say"
+    },
+    "info": {
+      "title": "Plan",
+      "outline": "your visit"
+    },
+    "welcome": {
+      "greeting": "Welcome to",
+      "name": "Kommineni",
+      "place": "Hospital"
+    }
+  }
+}

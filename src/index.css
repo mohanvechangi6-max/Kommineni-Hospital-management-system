@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B3C49;
+  --color-navy-hover: #0B5F59;
+  --color-teal: #0F766E;
+  --color-teal-hover: #0B5F59;
+  --color-soft-blue: #D6F0EC;
+  /* The one background colour of every page. Cards on it stay white. */
+  --color-page: #F8F4EA;
+  --color-surface: #FFFFFF;
+  --color-medical-blue: #1685D5;
+  --color-medical-teal: #18A999;
+  --color-emergency: #B42318;
+  --color-emergency-hover: #912018;
+  --color-ink-muted: #45606A;
+  --color-hairline: #D5E8E6;
+
+  --font-welcome: "Playfair Display", Georgia, serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-navy);
+    background-color: var(--color-page);
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-page);
+    color: var(--color-navy);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    letter-spacing: -0.015em;
+  }
+
+  /* Edge adds its own reveal icon; the forms provide one that works in every browser. */
+  input::-ms-reveal {
+    display: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-teal);
+    outline-offset: 2px;
+  }
+
+  /* The normal teal ring is hard to see on dark areas. */
+  .on-dark :focus-visible {
+    outline-color: #8ce3da;
+  }
+  .on-dark .bg-white :focus-visible {
+    outline-color: var(--color-teal);
+  }
+}
+
+@layer utilities {
+  /* Several colours run across the letters. Each one is dark enough to read on the home page background. */
+  .color-word {
+    color: transparent;
+    background-image: linear-gradient(90deg, #0f766e, #1d4ed8, #7e22ce, #be185d, #c2410c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    padding-bottom: 0.1em;
+  }
+  .marquee {
+    animation: marquee 48s linear infinite;
+  }
+  .spin-slow {
+    animation: spin 16s linear infinite;
+  }
+}
+
+/* The hero photo runs behind the navigation until the visitor scrolls.
+   Outside the layers, so it wins over the header's own colour classes. */
+:root:has(.under-header) .site-header[data-clear] {
+  background-color: transparent;
+  box-shadow: none;
+}
+.under-header {
+  margin-top: -4rem;
+}
+@media (width >= 64rem) {
+  .under-header {
+    margin-top: -72px;
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

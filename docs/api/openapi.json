@@ -1,0 +1,27 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Kommineni Super Speciality Hospital API",
+    "version": "1.0.0",
+    "description": "Phase 1 public content and contact enquiry API. Interactive docs served at /api/v1/docs outside production."
+  },
+  "servers": [{ "url": "/api/v1" }],
+  "paths": {
+    "/public/homepage": { "get": { "summary": "Aggregated homepage data from MongoDB" } },
+    "/public/settings": { "get": { "summary": "HospitalSettings and integration availability" } },
+    "/public/departments": { "get": { "summary": "Paginated published departments" } },
+    "/public/departments/{id}/photo": { "get": { "summary": "Uploaded department photo as WebP (size=large or small); 404 when the department is switched off" } },
+    "/admin/departments/{id}/status": { "patch": { "summary": "Switch a department on or off (hospital administrators)" } },
+    "/admin/departments/{id}/photo": {
+      "get": { "summary": "Uploaded photo, also for a switched-off department (hospital administrators)" },
+      "put": { "summary": "Replace the photo: JPG, PNG or WebP body up to 10 MB, details in the query (hospital administrators)" },
+      "delete": { "summary": "Remove the uploaded photo and go back to the stock photo (hospital administrators)" }
+    },
+    "/public/doctors": { "get": { "summary": "Paginated published doctors" } },
+    "/public/facilities": { "get": { "summary": "Paginated published facilities" } },
+    "/public/packages": { "get": { "summary": "Paginated published health packages (paise)" } },
+    "/public/articles": { "get": { "summary": "Paginated published health articles" } },
+    "/public/testimonials": { "get": { "summary": "Paginated approved, consented testimonials" } },
+    "/contact": { "post": { "summary": "Rate-limited validated contact enquiry saved to MongoDB" } }
+  }
+}
